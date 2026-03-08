@@ -1,0 +1,21 @@
+{
+    "name": "Raspa y Gorillaz",
+    "short_name": "Gori",
+    "start_url": "./index.html", 
+    "display": "standalone",
+    "orientation": "landscape",
+    "background_color": "#91013f", 
+    "theme_color": "#91013f",
+    "icons": [
+        {
+            "src": "icono.jpg",
+            "sizes": "192x192",
+            "type": "image/jpg"
+        },
+        {
+            "src": "icon.jpg", 
+            "sizes": "512x512",
+            "type": "image/jpeg"
+        }
+    ]
+}

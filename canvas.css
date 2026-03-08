@@ -1,0 +1,21 @@
+body {
+    margin: 0;
+    background: #91013f; /* Mantenido tu color maroon */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden; /* Agregado para evitar scroll en móvil */
+}
+
+#game {
+    width: 100%;
+    max-width: 900px;
+}
+
+canvas {
+    display: block;
+    margin: 0;
+    position: absolute;
+    touch-action: none; /* Agregado para mejor raspado táctil en móvil (evita scroll) */
+}
